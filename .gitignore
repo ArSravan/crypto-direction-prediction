@@ -1,0 +1,23 @@
+# data
+data/raw/
+data/processed/
+*.csv
+*.parquet
+
+# notebooks
+.ipynb_checkpoints/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# models
+*.pkl
+*.joblib
+
+# OS
+.DS_Store
+Thumbs.db

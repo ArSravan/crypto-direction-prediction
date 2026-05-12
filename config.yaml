@@ -1,0 +1,30 @@
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  merged_file: bybit_15m_merged_clean.csv
+
+symbols:
+  - BTCUSDT
+  - ETHUSDT
+  - SOLUSDT
+  - XRPUSDT
+  - DOGEUSDT
+
+target:
+  horizon: 1
+  type: next_candle_direction
+
+features:
+  lags: 32
+  rolling_windows:
+    - 8
+    - 16
+    - 32
+    - 96
+
+split:
+  test_days: 365
+  validation_days: 180
+
+model:
+  random_state: 42
